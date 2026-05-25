@@ -14,14 +14,6 @@ $router->patch('/note', 'notes/update.php');
 $router->get('/notes/create', 'notes/create.php');
 $router->post('/notes', 'notes/store.php');
 
-$router->get('/movies', 'movies/index.php');
-$router->get('/movie', 'movies/show.php');
-$router->delete('/movie', 'movies/destroy.php');
-$router->get('/movie/edit', 'movies/edit.php');
-$router->patch('/movie', 'movies/update.php');
-$router->get('/movies/create', 'movies/create.php');
-$router->post('/movies', 'movies/store.php');
-
 $router->get('/register', 'registration/create.php')->only('guest');
 $router->post('/register', 'registration/store.php')->only('guest');
 
